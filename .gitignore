@@ -38,3 +38,15 @@ build/
 # Local secrets
 .env
 application-local.properties
+
+
+# Application logs
+logs/
+*.log
+
+# Maven build output
+target/
+
+# Local secrets
+.env
+application-local.properties
